@@ -1,0 +1,1 @@
+This repo contains few examples of data base design.
